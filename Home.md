@@ -1,0 +1,1 @@
+Do never post a link to your site in random gitter chatrooms.
